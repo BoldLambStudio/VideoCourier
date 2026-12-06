@@ -1,11 +1,7 @@
 # LocalTransfers for Windows
 
-[Download LocalTransfers-Setup-0.4.3.exe](https://github.com/BoldLambStudio/VideoCourier/releases/download/v0.4.3/LocalTransfers-Setup-0.4.3.exe)
+[Download the latest Windows installer](https://github.com/BoldLambStudio/VideoCourier/releases/latest)
 
-Open the EXE, choose **Install and open**, then choose **Connect phone**. On your iPhone, open LocalTransfers and scan the PC's pairing code. Keep the Windows app open during transfers.
+Open the EXE and choose **Install and open**, then select **Connect phone** to pair your iPhone. Update the iPhone app in TestFlight to use the shared Files library.
 
-Version 0.4.3 includes its Windows runtime and HEIC preview decoder. No separate Node.js installation is needed. Received originals remain on your PC. Choose Light, Dark, or Match iPhone in Appearance.
-
-The corresponding iPhone update is version **0.4.0 (6)** in TestFlight for the existing Owner Testing group.
-
-[Latest Windows release](https://github.com/BoldLambStudio/VideoCourier/releases/latest)
+Add files on either device. LocalTransfers copies missing files when both apps are open and connected. A deletion from the Windows library waits until the iPhone syncs. Original files and exported copies stay in their original locations.
