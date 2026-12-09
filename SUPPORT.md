@@ -7,9 +7,9 @@ Local Transfers connects iPhone and Windows for original-file transfers, preview
 1. Get the Windows installer from the [latest release](https://github.com/BoldLambStudio/VideoCourier/releases/latest). Use the matching version shown in the iPhone app's Settings.
 2. Install and open Local Transfers on Windows 11 (x64).
 3. Connect both devices to the same trusted private network. In Windows, choose **Settings → Connect phone**. In the iPhone app, choose **Add → Connect a computer** and scan the pairing code.
-4. Choose a subscription or lifetime access on iPhone to enable new transfers. Keep both apps open and the PC awake while transferring.
+4. Start an eligible trial, subscribe or buy lifetime access on iPhone before importing or transferring new files. Keep both apps open and the PC awake while transferring.
 
-The Windows companion is free. On iPhone, the monthly plan offers a one-month free trial to eligible new subscribers and then renews at the price shown by Apple. A lifetime unlock is also available. Availability and localized prices are shown in the app.
+The Windows companion is free. On iPhone, the monthly plan offers a one-month free trial to eligible new subscribers and then renews at the price shown by Apple. A lifetime unlock is also available. Both plans are shown in the app. New local imports and transfers require active access; previously saved files remain available to view, play and export after access ends. Availability and localized prices are shown by Apple.
 
 ## Purchases
 

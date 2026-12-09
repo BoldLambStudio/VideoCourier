@@ -32,7 +32,7 @@ The app contains no advertising or analytics SDKs and does not track users acros
 
 ## Your controls
 
-You can remove local copies, forget a pairing, disable optional internet mode, cancel a subscription, or delete the app. Files saved in the iPhone app remain available to view, play and export when a subscription ends. New transfers require active subscription or lifetime access. Keep independent backups of important files.
+You can remove local copies, forget a pairing, disable optional internet mode, cancel a subscription, or delete the app. Files saved in the iPhone app remain available to view, play and export when a subscription ends. New imports and transfers require an active trial, subscription or lifetime purchase. Keep independent backups of important files.
 
 ## Contact
 
