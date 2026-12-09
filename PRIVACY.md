@@ -14,7 +14,7 @@ Deleting an original from Photos does not automatically delete its imported app 
 
 Same-network transfers connect the iPhone to the paired Windows computer using unencrypted HTTP. Use this mode only on a trusted private network. Pairing links grant access to the receiver and should be kept private.
 
-Optional internet access uses a Cloudflare tunnel. Traffic is protected by HTTPS to the relay, but this is not end-to-end encryption. Cloudflare processes traffic and connection metadata under its own [privacy policy](https://www.cloudflare.com/privacypolicy/). Your computer must remain running and connected. Internet mode is optional and can be disabled on Windows.
+Optional internet access uses a Cloudflare tunnel. Traffic is protected by HTTPS to the relay, but this is not end-to-end encryption. Cloudflare processes traffic and retains limited connection logs, which may include IP addresses, for service operation, reliability and security under its own [privacy policy](https://www.cloudflare.com/privacypolicy/). Your computer must remain running and connected. Internet mode is optional and can be disabled on Windows.
 
 ## Purchases and subscriptions
 
